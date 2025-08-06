@@ -1,0 +1,40 @@
+body{
+    background-image: url(download.jpeg);
+    background-repeat: no-repeat;
+    background-size: 1500px 700px;
+}
+form{
+    border: solid 1px rgb(6, 6, 6) hidden ;
+    width: 500px;
+    padding-left: 20px;
+    margin-left: 250px;
+}
+h1{
+    color: rgb(6, 6, 6);
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    color: rgb(0, 0, 1);
+    font-size: 22px;
+    font-weight: bold;
+
+}
+input{
+    height: 26px;
+    width: 350px;
+    border-radius: 20px;
+}
+button{
+    height: 50px;
+    width: 150px;
+    background-color: rebeccapurple;
+    font-size: 22px;
+    color: white;
+    font-weight:bold;
+    border-radius: 20px;
+}
+button:hover{
+    background-color: violet;
+}
